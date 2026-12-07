@@ -267,5 +267,7 @@ window.STORY = {
     "mice-small": { src: "https://upload.wikimedia.org/wikipedia/commons/5/52/White_lab_mice_near.JPG", alt: "A white laboratory mouse", credit: "Pogrebnoj-Alexandroff", license: "CC BY-SA 3.0", page: "https://commons.wikimedia.org/wiki/File:White_lab_mice_near.JPG" },
   },
 
-  credit: "This is a side project from my play Behind the Mask, about how trauma passes through families and shapes how East Africa talks about mental health."
+  credit: "This is a side project from my play Behind the Mask, about how trauma passes through families and shapes how East Africa talks about mental health.",
+
+  projectNote: "This website was developed for a class project. The research behind it is preliminary: it is based on a first reading of the studies, not a full review, so it is a starting point for discussion rather than a final answer."
 };
